@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-MarginTrackerApp<margin-tracker>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.margintracker.app.MarginTrackerApp",
+      "projectName": "margin-tracker",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
